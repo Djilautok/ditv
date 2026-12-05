@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="bbb" group-title="DitV demo",Big Buck Bunny (open movie)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="tos" group-title="DitV demo",Tears of Steel (open movie)
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="tos2" group-title="DitV demo",Tears of Steel (second source)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="bipbop" group-title="DitV demo",Apple test stream
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
