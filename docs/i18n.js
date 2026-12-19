@@ -40,9 +40,55 @@ var FR={
 "Product":"Produit","Release notes":"Notes de version","Legal":"Mentions légales","Privacy policy":"Politique de confidentialité","Contact":"Contact","Email":"E-mail","Made for Android TV":"Conçu pour Android TV",
 "DitV — a beautiful TV player for Android TV, Google TV and phones":"DitV — un beau lecteur TV pour Android TV, Google TV et téléphones",
 "Light or dark":"Clair ou sombre","Change language":"Changer de langue","DitV on GitHub":"DitV sur GitHub",
-"DitV's Home: today's matches by competition":"L'accueil de DitV : les matchs du jour par compétition","A match with the channels from your playlist that show it":"Un match avec les chaînes de votre playlist qui le diffusent"
+"DitV's Home: today's matches by competition":"L'accueil de DitV : les matchs du jour par compétition","A match with the channels from your playlist that show it":"Un match avec les chaînes de votre playlist qui le diffusent",
+"Privacy":"Confidentialité",
+"Terms":"Conditions",
+"DitV — Terms of service":"DitV — Conditions d'utilisation",
+"DitV — Privacy policy":"DitV — Politique de confidentialité",
+"Last updated: 13 December 2026 (DitV is now free)":"Dernière mise à jour : 13 décembre 2026 (DitV est désormais gratuit). Cette traduction est fournie pour vous aider : en cas de différence, la version anglaise fait foi.",
+"1. Who we are":"1. Qui nous sommes",
+"DitV is made by Djima Laurent Tokanou, an individual based in Kuwait (\"we\", \"us\"). Contact:":"DitV est réalisé par Djima Laurent Tokanou, un particulier établi au Koweït (« nous »). Contact :",
+"2. What DitV is":"2. Ce qu'est DitV",
+"DitV is a media player app for Android TV and Google TV. It plays playlists, streams and guide files that":"DitV est une application de lecture multimédia pour Android TV et Google TV. Elle lit les playlists, les flux et les fichiers de guide que",
+"you":"vous",
+"add from sources of your own choosing. DitV does not provide, host, sell or license any television channels, films, series or other content.":"ajoutez depuis les sources de votre choix. DitV ne fournit, n'héberge, ne vend et ne concède sous licence aucune chaîne de télévision, aucun film, aucune série ni aucun autre contenu.",
+"3. Your responsibility for content":"3. Votre responsabilité quant aux contenus",
+"You are solely responsible for the playlists and sources you add to DitV and for having the right to access and watch them in your country. Do not use DitV to access content you are not authorised to watch.":"Vous êtes seul responsable des playlists et des sources que vous ajoutez à DitV, et du fait d'avoir le droit d'y accéder et de les regarder dans votre pays. N'utilisez pas DitV pour accéder à des contenus que vous n'êtes pas autorisé à regarder.",
+"4. Price":"4. Prix",
+"DitV is free. Every feature, including":"DitV est gratuit. Toutes les fonctions, y compris",
+"Live Events":"les Événements en direct",
+"and":"et",
+"Multiview":"le Multiview",
+", is available without a subscription or payment. If paid features are offered in the future, they will be clearly marked in the app and these terms will be updated first.":", sont disponibles sans abonnement ni paiement. Si des fonctions payantes sont proposées à l'avenir, elles seront clairement indiquées dans l'application et ces conditions seront mises à jour au préalable.",
+"6. Availability and changes":"6. Disponibilité et évolutions",
+"We work to keep DitV and its features available but do not guarantee uninterrupted service. Features may change over time.":"Nous faisons en sorte que DitV et ses fonctions restent disponibles, sans garantir un service ininterrompu. Les fonctions peuvent évoluer avec le temps.",
+"7. Liability":"7. Responsabilité",
+"DitV is provided \"as is\". To the extent the law allows, we are not liable for indirect losses, or for content, availability or quality of streams from sources you add. Nothing in these terms limits rights you have under consumer law that cannot be excluded.":"DitV est fourni « en l'état ». Dans la mesure permise par la loi, nous ne sommes pas responsables des pertes indirectes, ni du contenu, de la disponibilité ou de la qualité des flux provenant des sources que vous ajoutez. Rien dans ces conditions ne limite les droits que vous accorde le droit de la consommation et qui ne peuvent être exclus.",
+"8. Changes to these terms":"8. Modification de ces conditions",
+"We may update these terms; the date above shows the latest version. Continuing to use DitV after a change means you accept the updated terms.":"Nous pouvons mettre à jour ces conditions ; la date ci-dessus indique la dernière version. Continuer à utiliser DitV après une modification vaut acceptation des conditions mises à jour.",
+"Last updated: 13 December 2026":"Dernière mise à jour : 13 décembre 2026. Cette traduction est fournie pour vous aider : en cas de différence, la version anglaise fait foi.",
+"DitV is a media player for Android TV and Google TV. It does not come with any channels, movies or series: it plays the playlists you add yourself.":"DitV est un lecteur multimédia pour Android TV et Google TV. Il n'inclut aucune chaîne, aucun film ni aucune série : il lit les playlists que vous ajoutez vous-même.",
+"What stays on your TV":"Ce qui reste sur votre TV",
+"The playlists you add (including any server address, username and password), your favorites, what you watched and where you stopped, your settings, and an optional TMDB key are kept only in DitV's private storage on your TV. We never receive them. Uninstalling DitV, or clearing its data, deletes them.":"Les playlists que vous ajoutez (y compris l'adresse du serveur, le nom d'utilisateur et le mot de passe), vos favoris, ce que vous avez regardé et où vous vous êtes arrêté, vos réglages et une éventuelle clé TMDB sont conservés uniquement dans le stockage privé de DitV sur votre TV. Nous ne les recevons jamais. Désinstaller DitV ou effacer ses données les supprime.",
+"What DitV connects to":"À quoi DitV se connecte",
+"Your playlist's server":"Le serveur de votre playlist",
+", to load and play what you added. Your login is only sent to that server.":", pour charger et lire ce que vous avez ajouté. Vos identifiants ne sont envoyés qu'à ce serveur.",
+"The Movie Database (TMDB)":"The Movie Database (TMDB)",
+", if you add a TMDB key, to show posters and details. Titles are looked up there.":", si vous ajoutez une clé TMDB, pour afficher les affiches et les détails. Les titres y sont recherchés.",
+"TheSportsDB and ESPN's image servers":"TheSportsDB et les serveurs d'images d'ESPN",
+", to show schedules and team logos for live events.":", pour afficher les calendriers et les logos des équipes des événements en direct.",
+"These services have their own privacy policies. DitV sends them only what is needed for these requests. DitV has no ads, no analytics and no tracking.":"Ces services ont leurs propres politiques de confidentialité. DitV ne leur envoie que ce qui est nécessaire à ces requêtes. DitV n'a ni publicité, ni statistiques, ni pistage.",
+"Accounts and payments":"Comptes et paiements",
+"DitV is free: there is no account to create and no payment. We do not collect your email address or any payment details.":"DitV est gratuit : aucun compte à créer et aucun paiement. Nous ne collectons ni votre adresse e-mail ni aucune donnée de paiement.",
+"Your choices":"Vos choix",
+"Everything DitV keeps is on your TV; uninstall DitV or clear its data to delete it. Questions:":"Tout ce que DitV conserve se trouve sur votre TV ; désinstallez DitV ou effacez ses données pour le supprimer. Questions :",
+"Children":"Enfants",
+"DitV is not directed at children. A parental PIN can lock playlists and groups.":"DitV ne s'adresse pas aux enfants. Un code parental permet de verrouiller des playlists et des groupes.",
+"Djima Laurent Tokanou, Kuwait ·":"Djima Laurent Tokanou, Koweït ·",
+"· or open an issue at":"· ou ouvrez un ticket sur",
+"This product uses the TMDB API but is not endorsed or certified by TMDB.":"Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB."
 };
-var nodes=[],attrs=[];
+var nodes=[],attrs=[],title=document.title;
 function collect(){
   var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n;
   while((n=w.nextNode())){var k=n.nodeValue.replace(/\s+/g,' ').trim(); if(FR[k]) nodes.push([n,n.nodeValue,k]);}
@@ -53,7 +99,7 @@ function apply(lang){
   nodes.forEach(function(x){var lead=x[1].match(/^\s*/)[0],trail=x[1].match(/\s*$/)[0]; x[0].nodeValue=fr?lead+FR[x[2]]+trail:x[1];});
   attrs.forEach(function(x){x[0].setAttribute(x[1],fr?FR[x[2]]:x[2]);});
   document.documentElement.lang=fr?'fr':'en';
-  document.title=fr?FR["DitV — a beautiful TV player for Android TV, Google TV and phones"]:"DitV — a beautiful TV player for Android TV, Google TV and phones";
+  document.title=fr&&FR[title]?FR[title]:title;
   var b=document.getElementById('langname'); if(b) b.textContent=fr?'FR':'EN';
 }
 function start(){
