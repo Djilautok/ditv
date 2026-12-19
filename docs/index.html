@@ -3,36 +3,223 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DitV — a TV player for Android TV and Google TV</title>
-  <meta name="description" content="DitV is a media player app for Android TV and Google TV. Play your own IPTV playlists, with a TV guide, live sports events and Multiview.">
-  <link rel="stylesheet" href="style.css">
+  <title>DitV — a beautiful TV player for Android TV, Google TV and phones</title>
+  <meta name="description" content="DitV is a free media player for Android TV, Google TV and Android phones. Play your own IPTV playlists with a TV guide, live sports events, Multiview, movies and series.">
+  <meta property="og:title" content="DitV — a beautiful TV player for Android TV">
+  <meta property="og:description" content="Your own playlists, a clear TV guide, every match with its channels, and Multiview. Free.">
+  <meta property="og:image" content="img/home-events.webp">
+  <meta name="theme-color" content="#2a0f6e">
+  <link rel="icon" href="img/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head>
 <body>
-<header>
-  <a class="brand" href="index.html">DitV</a>
-  <nav><a href="#features">Features</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
-</header>
-<main>
-  <h1>A beautiful TV player for Android TV and Google TV</h1>
-  <p class="lead">DitV plays the playlists you already have — live channels, movies and series — with a clear TV guide, made for the remote.</p>
-  <p class="muted"><strong>DitV is a player only.</strong> It does not include, sell or provide any channels, films or other content. You add your own playlist from your own provider.</p>
-  <p><a class="button" href="https://github.com/Djilautok/ditv/releases/latest">Download for Android TV</a></p>
 
-  <p class="muted">On Fire TV or any Android TV without the Play Store: open the <strong>Downloader</strong> app and enter the code <strong>7242605</strong>.</p>
+<div class="announce"><b>DitV 1.2.5 is out.</b> <a href="https://github.com/Djilautok/ditv/releases/latest">See what's new</a></div>
 
-  <h2 id="features">Everything is free</h2>
-  <div class="grid">
-    <div class="card"><h3>Live TV</h3><p class="muted">Your channels by group, with a large live preview and what's on now and next. Hold OK to put your channels in your own order.</p></div>
-    <div class="card"><h3>Movies &amp; Series</h3><p class="muted">Posters, details, continue watching and favorites.</p></div>
-    <div class="card"><h3>TV guide</h3><p class="muted">Up to 8 hours ahead, with smooth scrolling. Your provider's guide, plus your own XMLTV guide files.</p></div>
-    <div class="card"><h3>Live Events</h3><p class="muted">Today's matches on Home, each one with the channels from your playlist that show it.</p></div>
-    <div class="card"><h3>Multiview</h3><p class="muted">Up to four channels on screen at once, in three layouts, and your layouts saved on Home.</p></div>
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top"><img src="img/mark.png" alt="">DitV</a>
+    <div class="links" id="links">
+      <a href="#top" class="on">Home</a>
+      <a href="#features">Features</a>
+      <a href="#all">Everything</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="tools">
+      <a class="icon-btn" href="https://github.com/Djilautok/ditv" aria-label="DitV on GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+      <button class="icon-btn" id="theme" aria-label="Light or dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button class="icon-btn menu-btn" id="menu" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
   </div>
-  <p class="muted">No subscription and no payment: every feature of DitV is free.</p>
+</nav>
+
+<main class="wrap" id="top">
+
+  <section class="band hero">
+    <a class="pill-new" href="https://github.com/Djilautok/ditv/releases/latest"><b>New</b> DitV now speaks French and refreshes your playlist by itself <span>→</span></a>
+    <div class="hero-grid">
+      <h1>A beautiful TV player <span>for your TV and phone</span></h1>
+      <div>
+        <p class="lead">Play the playlist you already have, made for the remote: live channels with a clear guide, every match with the channels that show it, movies, series and Multiview.</p>
+        <div class="btns">
+          <a class="btn btn-light" href="https://github.com/Djilautok/ditv/releases/latest/download/DitV.apk">Download v1.2.5 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+          <a class="btn btn-glass" href="#download">Fire TV: Downloader code <span class="code">7242605</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="screen">
+      <img src="img/home-events.webp" alt="DitV's Home: today's matches by competition" width="1600" height="900">
+      <img class="float" src="img/match-nba.webp" alt="A match with the channels from your playlist that show it" loading="lazy">
+    </div>
+  </section>
+
+  <div class="stats rv">
+    <div class="stat"><b>Free</b><small>every feature, no subscription</small></div>
+    <div class="stat"><b>4</b><small>channels at once in Multiview</small></div>
+    <div class="stat"><b>8 h</b><small>of TV guide ahead</small></div>
+    <div class="stat"><b>20+</b><small>leagues on Home, each with its own card</small></div>
+    <div class="stat"><b>15</b><small>free guides added in one click</small></div>
+  </div>
+  <div class="platforms rv">
+    <span>Android TV · Google TV · Fire TV · Android phones</span>
+    <span class="get">Get it on <a class="chip" href="https://github.com/Djilautok/ditv/releases/latest">GitHub</a><a class="chip" href="#download">Downloader</a></span>
+  </div>
+  <p class="disclaimer"><b>DitV is a player only.</b> It does not include, sell or provide any channels, films or other content. You add your own playlist from your own provider. <a href="terms.html" style="text-decoration:underline">Terms of service</a></p>
+
+  <section class="block" id="features">
+    <div class="head rv">
+      <h2>Made for the remote, <span>and for match day</span></h2>
+      <p>Real screens from DitV on Android TV. Each match takes its competition's own colours, from the Premier League to the NBA.</p>
+    </div>
+    <div class="bento">
+      <article class="tile g-red t-wide rv">
+        <h3>Every match, and the channels that show it</h3>
+        <p>Today's games on Home, by competition. Open one to see the channels in your playlist that carry it: channels made for the match, the ones whose guide shows it, and the official broadcasters.</p>
+        <div class="shot"><img src="img/match-channels.webp" alt="A Premier League match with its channels" loading="lazy"></div>
+      </article>
+      <article class="tile g-teal t-side rv">
+        <h3>Watch four at once</h3>
+        <p>Multiview puts up to four channels on screen, in three layouts. Save a layout and find it on Home.</p>
+        <div class="mv"><i></i><i></i><i></i><i></i></div>
+      </article>
+      <article class="tile g-violet t-third rv">
+        <h3>Live TV with a preview</h3>
+        <p>Your channels by group, with a large live preview and what's on now and next.</p>
+        <div class="side-shot"><img src="img/live-tv.webp" alt="Live TV with a channel preview" loading="lazy"></div>
+      </article>
+      <article class="tile g-orange t-third rv">
+        <h3>Movies and series</h3>
+        <p>Posters, details, continue watching, seasons, and the next episode ready when one ends.</p>
+        <div class="side-shot"><img src="img/movies.webp" alt="Trending movies in DitV" loading="lazy"></div>
+      </article>
+      <article class="tile g-blue t-third rv">
+        <h3>In your language</h3>
+        <p>DitV follows your device's language. French is here, with more to come.</p>
+        <div class="lang"><div>Français <em>Langue de l'appareil</em></div><div>English <em>Device language</em></div><div>More soon <em>…</em></div></div>
+      </article>
+      <article class="tile g-ink t-full rv">
+        <h3>Home, your way</h3>
+        <p>Pick the competitions and teams you follow, and DitV makes a row for each one. Reorder, hide and lock your channel groups by holding OK.</p>
+        <div class="shot" style="max-width:860px"><img src="img/home-sections.webp" alt="Home rows for each competition" loading="lazy"></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="all">
+    <div class="soft rv">
+      <div class="head">
+        <h2>30 things DitV does, <span>all of them free</span></h2>
+        <p>No Premium, no ads and no account: everything below is in the app you download.</p>
+      </div>
+      <ol class="list">
+        <li>Xtream and M3U playlists</li>
+        <li>Add a playlist from your phone with a QR code</li>
+        <li>Playlist refreshed in the background at start</li>
+        <li>TV guide up to 8 hours ahead</li>
+        <li>Your own XMLTV guide files</li>
+        <li>15 free country guides in one click</li>
+        <li>Live Events on Home, by competition</li>
+        <li>Each match with its channels</li>
+        <li>A card design for each league</li>
+        <li>Follow teams and competitions</li>
+        <li>Multiview, up to four channels</li>
+        <li>Saved Multiview layouts on Home</li>
+        <li>Live preview while you browse</li>
+        <li>Channel quality read from the name</li>
+        <li>Real picture quality remembered</li>
+        <li>Hold OK to reorder, hide and lock groups</li>
+        <li>Movies and series with posters</li>
+        <li>Continue watching on every category</li>
+        <li>Next episode, ready when one ends</li>
+        <li>Seasons and episodes at a glance</li>
+        <li>Audio tracks and subtitles</li>
+        <li>Sleep timer</li>
+        <li>Parental PIN</li>
+        <li>Dark and Liquid glass themes</li>
+        <li>See-through panels, your choice of amount</li>
+        <li>Featured carousel on Home</li>
+        <li>Menu along the top or on the left</li>
+        <li>Phone app: swipe to change channel</li>
+        <li>Phone app: slide for volume and brightness</li>
+        <li>Update popup with what's new</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="download">
+    <div class="head rv">
+      <h2>Get DitV <span>on your TV</span></h2>
+      <p>One app for Android TV, Google TV, Fire TV and Android phones. Android 8.0 or newer.</p>
+    </div>
+    <div class="dl rv">
+      <div class="dcard dmain">
+        <h3>Android TV and Google TV</h3>
+        <p>APK · version 1.2.5<br>Android 8.0 or newer</p>
+        <a class="btn btn-light" href="https://github.com/Djilautok/ditv/releases/latest/download/DitV.apk">Download APK <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+      </div>
+      <div class="dcard">
+        <h3>Fire TV</h3>
+        <p>Open the Downloader app<br>and enter the code <b class="code">7242605</b></p>
+      </div>
+      <div class="dcard">
+        <h3>Android phones</h3>
+        <p>The same APK<br>Swipe, slide and Liquid glass</p>
+        <a class="go" href="https://github.com/Djilautok/ditv/releases/latest/download/DitV.apk">Download APK <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+      </div>
+      <div class="dcard">
+        <h3>Updates</h3>
+        <p>DitV tells you when a new version is out,<br>and installs it in one click</p>
+        <a class="go" href="https://github.com/Djilautok/ditv/releases">All versions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="dcard">
+        <h3>Your playlist</h3>
+        <p>Add it on the TV, or scan the QR code<br>in Settings and type it on your phone</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="faq">
+      <div class="rv"><h2>Questions <span>and answers</span></h2></div>
+      <div class="rv">
+        <details><summary>What is DitV?</summary><p>DitV is a media player for Android TV, Google TV and Android phones. It plays the playlists you add yourself, with a TV guide, live sports events, Multiview, movies and series.</p></details>
+        <details><summary>Does DitV come with channels?</summary><p>No. DitV is a player only: it doesn't include, sell or provide any channels, films or other content. You add a playlist from your own provider.</p></details>
+        <details><summary>Is DitV really free?</summary><p>Yes. Every feature is free, with no subscription, no ads and no account.</p></details>
+        <details><summary>How do I install it on a Fire TV?</summary><p>Install the Downloader app from the Amazon store, open it and enter the code <b>7242605</b>. On other TVs, download the APK from <a href="https://github.com/Djilautok/ditv/releases/latest">GitHub</a>.</p></details>
+        <details><summary>Which languages does DitV speak?</summary><p>DitV follows your device's language. It's in English and French today.</p></details>
+        <details><summary>How is my privacy handled?</summary><p>Your playlists, history and settings stay on your device. Read the <a href="privacy.html">privacy policy</a>.</p></details>
+      </div>
+    </div>
+  </section>
 </main>
-<footer>
-  <p><a href="terms.html">Terms of service</a><a href="privacy.html">Privacy policy</a></p>
-  <p>© 2026 DitV · Contact: <a href="mailto:djilautok@gmail.com">djilautok@gmail.com</a></p>
+
+<footer class="wrap">
+  <div class="endband">
+    <div class="end-top">
+      <h2>Make your TV feel new <span>tonight</span></h2>
+      <a class="btn btn-light" href="https://github.com/Djilautok/ditv/releases/latest/download/DitV.apk">Download for free <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v14M6 12l6 6 6-6"/></svg></a>
+    </div>
+    <div class="foot">
+      <div><a class="brand" href="#top"><img src="img/mark.png" alt="">DitV</a><p>DitV is a player only and is not affiliated with any channel, league, provider or brand shown in the app.</p></div>
+      <div><h4>Product</h4><ul><li><a href="#download">Download</a></li><li><a href="https://github.com/Djilautok/ditv/releases">Release notes</a></li><li><a href="#features">Features</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="terms.html">Terms of service</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="https://github.com/Djilautok/ditv">GitHub</a></li><li><a href="mailto:djilautok@gmail.com">Email</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 DitV</span><span>Made for Android TV</span></div>
+    <div class="giant" aria-hidden="true">DitV</div>
+  </div>
 </footer>
+
+<script>
+document.getElementById('theme').onclick=function(){var d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}};
+document.getElementById('menu').onclick=function(){document.getElementById('links').classList.toggle('open')};
+document.querySelectorAll('#links a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('links').classList.remove('open')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
 </body>
 </html>
